@@ -13,6 +13,7 @@ Each guide is standalone: from zero to working, with no dependence on any other 
 | 05 | [Torrent Throttling with Automatic Block](05-torrent-throttling-auto-block.md) | Advanced |
 | 06 | [Guaranteed Bandwidth for Priority Devices](06-guaranteed-bandwidth-priority-devices.md) | Intermediate |
 | 07 | [Secure Remote WinBox Access](07-secure-remote-winbox-access.md) | Intermediate |
+| 08 | [Port Forwarding to Internal Devices](08-port-forwarding-internal-devices.md) | Intermediate |
 
 More guides coming: new local network, second WAN, bandwidth limits, firewall filtering, exam mode, remote access.
 
