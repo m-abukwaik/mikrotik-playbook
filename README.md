@@ -1,2 +1,15 @@
-# mikrotik-playbook
-Field-tested MikroTik RouterOS guides: backup, multi-WAN, firewall, queues, remote access
+# MikroTik Playbook
+
+Field-tested MikroTik RouterOS guides from real multi-site networks.
+Each guide is standalone: from zero to working, with no dependence on any other guide.
+
+## Guides
+| # | Guide | Level |
+|---|---|---|
+| 01 | [Backup and Restore](01-backup-and-restore.md) | Easy |
+
+More guides coming: new local network, second WAN, bandwidth limits, firewall filtering, exam mode, remote access.
+
+## Author
+**Mohammed ABUKWAIK**: IT Infrastructure & Operations Manager
+[LinkedIn](https://www.linkedin.com/in/m-abukwaik)
