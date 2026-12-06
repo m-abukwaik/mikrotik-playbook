@@ -10,6 +10,7 @@ Each guide is standalone: from zero to working, with no dependence on any other 
 | 02 | [Add a New Local Network](02-add-new-local-network.md) | Easy |
 | 03 | [Dual WAN: Load Balancing + Failover](03-dual-wan-load-balancing-failover.md) | Intermediate |
 | 04 | [Fair Bandwidth Sharing (Queue Tree + PCQ)](04-fair-bandwidth-sharing-pcq.md) | Intermediate |
+| 05 | [Torrent Throttling with Automatic Block](05-torrent-throttling-auto-block.md) | Advanced |
 
 More guides coming: new local network, second WAN, bandwidth limits, firewall filtering, exam mode, remote access.
 
