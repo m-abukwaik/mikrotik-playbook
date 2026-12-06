@@ -7,6 +7,7 @@ Each guide is standalone: from zero to working, with no dependence on any other 
 | # | Guide | Level |
 |---|---|---|
 | 01 | [Backup and Restore](01-backup-and-restore.md) | Easy |
+| 02 | [Add a New Local Network](02-add-new-local-network.md) | Easy |
 
 More guides coming: new local network, second WAN, bandwidth limits, firewall filtering, exam mode, remote access.
 
