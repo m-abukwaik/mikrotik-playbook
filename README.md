@@ -6,6 +6,7 @@ Each guide is standalone: from zero to working, with no dependence on any other 
 ## Guides
 | # | Guide | Level |
 |---|---|---|
+| 00 | [First-Time Internet Setup](00-first-time-internet-setup.md) | Easy |
 | 01 | [Backup and Restore](01-backup-and-restore.md) | Easy |
 | 02 | [Add a New Local Network](02-add-new-local-network.md) | Easy |
 | 03 | [Dual WAN: Load Balancing + Failover](03-dual-wan-load-balancing-failover.md) | Intermediate |
